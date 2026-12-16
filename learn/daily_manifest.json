@@ -711,5 +711,11 @@
     "records": 115,
     "approx_lines": 460,
     "timestamp": "2026-12-15T14:33:25.763978+00:00"
+  },
+  "2026-12-16": {
+    "subject": "human_behaviour",
+    "records": 115,
+    "approx_lines": 460,
+    "timestamp": "2026-12-16T09:03:06.580311+00:00"
   }
 }
