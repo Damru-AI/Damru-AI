@@ -783,5 +783,11 @@
     "records": 115,
     "approx_lines": 460,
     "timestamp": "2026-12-30T00:07:45.331886+00:00"
+  },
+  "2026-12-30": {
+    "subject": "mathematics",
+    "records": 115,
+    "approx_lines": 460,
+    "timestamp": "2026-12-31T00:10:20.907706+00:00"
   }
 }
