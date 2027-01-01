@@ -789,5 +789,11 @@
     "records": 115,
     "approx_lines": 460,
     "timestamp": "2026-12-31T00:10:20.907706+00:00"
+  },
+  "2026-12-31": {
+    "subject": "science",
+    "records": 115,
+    "approx_lines": 460,
+    "timestamp": "2027-01-01T00:06:06.820597+00:00"
   }
 }
